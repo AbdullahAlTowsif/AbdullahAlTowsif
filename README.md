@@ -1,9 +1,9 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=cylinder&color=gradient&customColorList=6,11,20,24&height=260&section=header&text=Abdullah%20Al%20Towsif&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=40&desc=Backend%20Engineer%20%E2%80%A2%20Building%20Secure%2C%20Scalable%20APIs&descAlignY=62&descSize=20" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20,24&height=240&section=header&text=Abdullah%20Al%20Towsif&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Backend%20Engineer%20%E2%80%A2%20Secure%20APIs%20%E2%80%A2%20Real-Time%20Systems%20%E2%80%A2%20AI%20Features&descAlignY=58&descSize=17" width="100%" alt="Abdullah Al Towsif"/>
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00C9A7&center=true&vCenter=true&width=700&lines=Hi+there%2C+I'm+Towsif+%F0%9F%91%8B;Backend+Engineer+from+Bangladesh+%F0%9F%87%A7%F0%9F%87%A9;Node.js+%C2%B7+TypeScript+%C2%B7+Go+%C2%B7+ASP.NET;Currently+learning+ASP.NET+%26+Django+%E2%9A%A1;Looking+for+my+first+full-time+tech+role+%F0%9F%8E%AF" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00C9A7&center=true&vCenter=true&width=700&lines=Hi+there%2C+I'm+Towsif+%F0%9F%91%8B;I+build+secure+APIs+and+the+apps+around+them;Node.js+%C2%B7+TypeScript+%C2%B7+Express+%C2%B7+Next.js;I+dig+deep+into+systems%2C+not+just+surface+code;Open+to+backend+and+full-stack+roles+%F0%9F%8E%AF" alt="Typing SVG"/>
 </a>
 
 <br/><br/>
@@ -11,7 +11,7 @@
 [![Portfolio](https://img.shields.io/badge/Portfolio-00C9A7?style=for-the-badge&logo=vercel&logoColor=white)](https://abdullah-al-towsif-v2.vercel.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abdullah-al-towsif-1528ba345/)
 [![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/abdullahaltowsif/)
-[![Twitter](https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)](https://x.com/towsif635)
+[![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/towsif635)
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:abdullah.al.towsif2002@gmail.com)
 
 </div>
@@ -20,29 +20,19 @@
 
 ## 👨‍💻 About Me
 
-```yaml
-name: Abdullah Al Towsif
-location: Chittagong, Bangladesh
-education: B.Sc. in CSE, NITER (affiliated with University of Dhaka) — Graduated 2026
-role: Aspiring Backend Engineer
-focus: Clean, scalable backend systems & well-designed REST APIs
-currently_learning: [ASP.NET, Django]
-hobbies: [Watching Movies, Gaming, Exploring New Tech]
-current_goal: Landing my first full-time role in tech 🎯
+Computer Science graduate and aspiring **Backend Engineer** with hands-on experience building full-stack applications using **Node.js, Express, TypeScript and Next.js**. I'm a self-motivated lifelong learner who is passionate about secure APIs, real-time systems and AI-powered features.
+
+```typescript
+const towsif = {
+  location: "Dhaka, Bangladesh",
+  education: "B.Sc. in CSE, NITER (University of Dhaka), 2022 – 2026, CGPA 3.31/4",
+  role: "Aspiring Backend Engineer",
+  focus: ["Secure APIs", "Real-time systems", "AI-powered features"],
+  familiarWith: ["Golang", "Django", "Django REST Framework"],
+  hobbies: ["Watching movies", "Gaming", "Exploring new tech"],
+  currentGoal: "Landing my first full-time role in tech 🎯",
+};
 ```
-
-- 🎓 CS graduate who digs into systems and concepts, not just surface-level code
-- 🔭 Building full-stack products with **Next.js + Express + PostgreSQL/MongoDB**
-- 🌱 Currently learning **ASP.NET** and deepening my **Django** backend skills
-- 🧩 Solving problems on [LeetCode](https://leetcode.com/u/abdullahaltowsif/) to sharpen DSA
-- 🤖 AI-native workflow: Claude, OpenCode, Copilot, plus LLM integrations (Gemini, OpenRouter)
-- 💬 Ask me about **TypeScript, Node.js, React, Prisma, JWT/RBAC, or Go**
-
----
-
-## 🎯 Current Goal
-
-> **Landing my first full-time role in tech.** I'm open to backend and full-stack opportunities. Feel free to reach out via [LinkedIn](https://www.linkedin.com/in/abdullah-al-towsif-1528ba345/) or [email](mailto:abdullah.al.towsif2002@gmail.com).
 
 ---
 
@@ -52,74 +42,84 @@ current_goal: Landing my first full-time role in tech 🎯
 
 **Languages**
 
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=csharp&logoColor=white)
+<img src="https://skillicons.dev/icons?i=js,ts,py,cpp" alt="JavaScript, TypeScript, Python, C++"/>
 
-**Backend**
+**Backend & Databases**
 
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
-![ASP.NET](https://img.shields.io/badge/ASP.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
-![Socket.io](https://img.shields.io/badge/Socket.io-010101?style=for-the-badge&logo=socketdotio&logoColor=white)
-![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
+<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,postgres,prisma,redis" alt="Node.js, Express, MongoDB, PostgreSQL, Prisma, Redis"/>
 
-**Databases & ORMs**
-
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
-![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
+![Mongoose](https://img.shields.io/badge/Mongoose-880000?style=flat-square&logo=mongoose&logoColor=white)
+![Socket.io](https://img.shields.io/badge/Socket.io-010101?style=flat-square&logo=socketdotio&logoColor=white)
 
 **Frontend**
 
-![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![Redux](https://img.shields.io/badge/Redux-764ABC?style=for-the-badge&logo=redux&logoColor=white)
-![TailwindCSS](https://img.shields.io/badge/Tailwind-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
-![shadcn/ui](https://img.shields.io/badge/shadcn%2Fui-000000?style=for-the-badge&logo=shadcnui&logoColor=white)
+<img src="https://skillicons.dev/icons?i=react,nextjs,redux,tailwind,html,css" alt="React, Next.js, Redux, Tailwind CSS, HTML, CSS"/>
 
-**Auth, Payments & DevOps**
+![shadcn/ui](https://img.shields.io/badge/shadcn%2Fui-000000?style=flat-square&logo=shadcnui&logoColor=white)
+![TanStack Query](https://img.shields.io/badge/TanStack_Query-FF4154?style=flat-square&logo=reactquery&logoColor=white)
+![DaisyUI](https://img.shields.io/badge/DaisyUI-5A0EF8?style=flat-square&logo=daisyui&logoColor=white)
 
-![JWT](https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white)
-![Stripe](https://img.shields.io/badge/Stripe-635BFF?style=for-the-badge&logo=stripe&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
-![Render](https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=black)
+**DevOps & Tools**
 
-**Tools & Testing**
+<img src="https://skillicons.dev/icons?i=docker,vercel,firebase,git,github,postman,vscode" alt="Docker, Vercel, Firebase, Git, GitHub, Postman, VS Code"/>
 
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-![Jest](https://img.shields.io/badge/Jest-C21325?style=for-the-badge&logo=jest&logoColor=white)
-![Vitest](https://img.shields.io/badge/Vitest-6E9F18?style=for-the-badge&logo=vitest&logoColor=white)
-![Selenium](https://img.shields.io/badge/Selenium-43B02A?style=for-the-badge&logo=selenium&logoColor=white)
-![Sentry](https://img.shields.io/badge/Sentry-362D59?style=for-the-badge&logo=sentry&logoColor=white)
+![Render](https://img.shields.io/badge/Render-46E3B7?style=flat-square&logo=render&logoColor=black)
+![ClickUp](https://img.shields.io/badge/ClickUp-7B68EE?style=flat-square&logo=clickup&logoColor=white)
+
+**Testing & Monitoring**
+
+<img src="https://skillicons.dev/icons?i=jest,vitest,selenium,sentry" alt="Jest, Vitest, Selenium, Sentry"/>
+
+![React Testing Library](https://img.shields.io/badge/React_Testing_Library-E33332?style=flat-square&logo=testinglibrary&logoColor=white)
+
+**Auth & Payments**
+
+![JWT](https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white)
+![OAuth 2.0](https://img.shields.io/badge/OAuth_2.0-EB5424?style=flat-square&logo=auth0&logoColor=white)
+![Passport.js](https://img.shields.io/badge/Passport.js-34E27A?style=flat-square&logo=passport&logoColor=black)
+![Better Auth](https://img.shields.io/badge/Better_Auth-000000?style=flat-square)
+![bcrypt](https://img.shields.io/badge/bcrypt-4A5568?style=flat-square)
+![RBAC](https://img.shields.io/badge/RBAC-0F766E?style=flat-square)
+![Stripe](https://img.shields.io/badge/Stripe-635BFF?style=flat-square&logo=stripe&logoColor=white)
+![SSLCommerz](https://img.shields.io/badge/SSLCommerz-295CAB?style=flat-square)
+
+**AI-Native Development**
+
+![Claude](https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=claude&logoColor=white)
+![OpenCode](https://img.shields.io/badge/OpenCode-111111?style=flat-square)
+![ChatGPT](https://img.shields.io/badge/ChatGPT-10A37F?style=flat-square)
+![GitHub Copilot](https://img.shields.io/badge/GitHub_Copilot-000000?style=flat-square&logo=githubcopilot&logoColor=white)
+![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
+![OpenRouter](https://img.shields.io/badge/OpenRouter-6467F2?style=flat-square)
+
+**Familiar With**
+
+<img src="https://skillicons.dev/icons?i=go,django" alt="Golang, Django"/>
+
+![Django REST Framework](https://img.shields.io/badge/Django_REST_Framework-A30000?style=flat-square&logo=django&logoColor=white)
+
+**CS Fundamentals**
+
+`RESTful API` · `OOP` · `DSA` · `Design Patterns` · `SDLC`
 
 </div>
 
 ---
 
-## 📊 GitHub Stats
+## 📊 GitHub Analytics
 
 <div align="center">
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=AbdullahAlTowsif&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true&rank_icon=github"/>
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AbdullahAlTowsif&layout=compact&theme=tokyonight&hide_border=true&langs_count=8"/>
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=AbdullahAlTowsif&show_icons=true&theme=tokyonight&include_all_commits=true&hide_border=true&rank_icon=github" alt="GitHub stats"/>
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AbdullahAlTowsif&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top languages"/>
 
 <br/>
 
-<img src="https://streak-stats.demolab.com/?user=AbdullahAlTowsif&theme=tokyonight&hide_border=true&border_radius=8"/>
+<img src="https://streak-stats.demolab.com/?user=AbdullahAlTowsif&theme=tokyonight&hide_border=true&border_radius=8" alt="GitHub streak"/>
 
 <br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=AbdullahAlTowsif&theme=tokyo-night&hide_border=true&area=true"/>
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=AbdullahAlTowsif&theme=tokyo-night&hide_border=true&area=true" alt="Activity graph"/>
 
 </div>
 
@@ -130,7 +130,7 @@ current_goal: Landing my first full-time role in tech 🎯
 <div align="center">
 
 <a href="https://leetcode.com/u/abdullahaltowsif/">
-  <img src="https://leetcard.jacoblin.cool/abdullahaltowsif?theme=dark&font=Fira%20Code&ext=heatmap" alt="LeetCode Stats" />
+  <img src="https://leetcard.jacoblin.cool/abdullahaltowsif?theme=dark&font=Fira%20Code&ext=heatmap" alt="LeetCode stats"/>
 </a>
 
 </div>
@@ -139,20 +139,25 @@ current_goal: Landing my first full-time role in tech 🎯
 
 ## 🏅 Courses, Hackathons & Achievements
 
-- 🏆 **Round 2 Qualifier**, SOLVIO AI Hackathon 2025
-- 🤝 **Participant**, NextGen Hackathon (IIUC) 2025
-- 📜 Next Level Web Development & Complete Web Development, Programming Hero
-- 🐍 100 Days of Python, Udemy
-- 🦈 GitHub: Pull Shark · 🎲 YOLO
+| | Achievement | From |
+|:-:|---|---|
+| 🏆 | **Round 2 Qualifier** | SOLVIO AI Hackathon 2025 |
+| 🤝 | **Participant** | NextGen Hackathon (IIUC) 2025 |
+| 📜 | Next Level Web Development | Programming Hero |
+| 📜 | Complete Web Development Course | Programming Hero |
+| 🐍 | 100 Days of Python | Udemy |
+| 🦈 | Pull Shark · YOLO | GitHub |
+
+---
 
 <div align="center">
 
-![Profile Views](https://visitor-badge.laobi.icu/badge?page_id=AbdullahAlTowsif.AbdullahAlTowsif)
+### 🤝 Let's build something great together
 
-<br/>
+I'm open to backend and full-stack opportunities. Reach me on [LinkedIn](https://www.linkedin.com/in/abdullah-al-towsif-1528ba345/) or by [email](mailto:abdullah.al.towsif2002@gmail.com).
 
-**Thanks for stopping by! Let's build something great together 🤝**
+![Profile views](https://visitor-badge.laobi.icu/badge?page_id=AbdullahAlTowsif.AbdullahAlTowsif)
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=24,20,11,6&height=90&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20,24&height=120&section=footer" width="100%" alt=""/>
 
 </div>
